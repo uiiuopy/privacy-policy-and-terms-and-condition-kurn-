@@ -261,8 +261,8 @@
             (local IndexedDB / device storage). We do <strong>not</strong> operate central servers that store or read your journal data.
           </li>
           <li>
-            <strong>On-Device Encryption:</strong> Optional Master PIN security uses local Argon2id key derivation and
-            AES-256-GCM encryption. Keys are generated on your device and never transmitted across any network.
+            <strong>On-Device Encryption:</strong> Optional Master PIN security uses local <strong>PBKDF2 (SHA-256, 100,000 iterations)</strong> key derivation and
+            <strong>AES-256-GCM</strong> encryption via the Web Crypto API. Keys are generated on your device and never transmitted across any network.
           </li>
           <li>
             <strong>No Tracking, Ads, or Data Brokers:</strong> Mindful Space contains zero advertising SDKs,
@@ -280,7 +280,7 @@
           </li>
           <li>
             <strong>Right to Export &amp; Erasure:</strong> Because all data resides on your device, you can export your entries
-            (PDF / image reports) or permanently erase your data at any time by clearing the app&rsquo;s storage or uninstalling the app.
+            (PDF reports) or permanently erase all local records at any time using the in-app <strong>Wipe Database</strong> button inside Past Entries (or by uninstalling the app).
           </li>
         </ul>
       </section>
@@ -332,7 +332,7 @@
             readable, editable, and exportable. Your personal reflections are never locked behind a paywall.
           </li>
           <li>
-            <strong>Renewing Specialized Modules:</strong> To request an extension key for specialized clinical modules,
+            <strong>Extending Specialized Modules (Strictly Free):</strong> Extension keys are provided <strong>strictly free of charge</strong> with no fees or purchases required for existing therapy clients and research participants. To request a free key,
             contact us at <a href="mailto:kurn.support@gmail.com">kurn.support@gmail.com</a> or visit
             <a href="https://jaanvinshaji.co.in/" target="_blank" rel="noopener noreferrer">jaanvinshaji.co.in</a>.
           </li>
