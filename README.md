@@ -1,0 +1,1 @@
+# privacy-policy-and-terms-and-condition-kurn-
